@@ -82,6 +82,16 @@
     }
   },
   "ext": {
+    "i18n": {
+      "en": {
+        "name": "BUBBLE LINE",
+        "description": "BUBBLE LINE — colorful bubbles strung on a single line, orange, yellow and blue\n\nHours, minutes and AM/PM each take a bubble, and the seconds are the small blue bubble at the side. Simple; free to take.\nIt's a remake of the pubbel watch face\n\nCurrently supports Xiaomi Smart Band 10 / 11 / 9 Pro / 10 Pro / REDMI Watch 6\nUpdate: made Smart Band 9 Pro / 10 Pro versions, and also added a REDMI Watch 6 version\n\nDue to AstroBox platform limits, Live Photos can't be uploaded. To see the screen-on and AOD animations, and detailed instructions on how to use it, head over to Xiaohongshu (RedNote) @叫我Brin就好"
+      },
+      "ja": {
+        "name": "BUBBLE LINE",
+        "description": "BUBBLE LINE — 1本の線でつながったカラフルな泡、オレンジ・黄・青\n\n時・分・午前午後がそれぞれ1つの泡に入り、秒は横の小さな青い泡です。シンプルな文字盤なので、ご自由にどうぞ。\npubbel文字盤の復刻版です。\n\n現在、Xiaomi Smart Band 10 / 11 / 9 Pro / 10 Pro / REDMI Watch 6に対応しています。\n更新：Smart Band 9 Pro / 10 Pro版を作り、REDMI Watch 6版も追加しました。\n\nAstroBoxの仕様上、Live Photoをアップロードできません。画面点灯時と常時表示(AOD)のアニメーション、詳しい使い方の説明は、小紅書（RedNote）@叫我Brin就好 をご覧ください。"
+      }
+    },
     "enableAstroBoxCreatorFeatures": true
   }
 }
